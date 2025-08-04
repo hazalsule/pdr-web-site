@@ -1,0 +1,86 @@
+.content{
+    &.our-services{
+        .our-services-item{
+            .wpb-wrapper{
+                transition: all 1s;
+                padding: 2rem 0;
+                margin-top:3rem;
+                &:hover{
+                    transform: translate(0px,-100px);
+                    .wpb-itm{
+                        i{                            
+                            background-color: $primary-color-1;
+                            color: $black;
+                        }
+                    }
+                    .card{
+                        background-color: $primary-color-1;
+                        color: $black;
+                        span{
+                            color: $black;
+                        }
+                    }
+                }
+                .wpb-itm{
+                    text-align: center;
+                    padding: 1rem 0;
+                    i{
+                        transform: translate(-50%,-50%) rotate(45deg);
+                        box-sizing: content-box;
+                        margin-left: 3rem;
+                        color: $white;
+                        background-color: $primary-color-2;
+                        width: 2em;
+                        height: 2em;
+                        line-height: 2em;
+                        text-align: center;
+                        border: 2px solid transparent;
+                        font-style: normal;
+                        font-size: 26px;
+                        transition: all .2s ease-in-out;
+                        &:hover{
+                            color: $primary-color-2;
+                        }
+                        &::before{
+                            display: block;
+                            transform: rotate(-45deg);
+                        }
+                    }
+                }
+                .card{
+                    border: 0 !important;
+                    border-radius: 0 !important;
+                    background-color: $primary-color-2;
+                    padding: 2rem;
+                    color: #e5deda;
+                    height: 385px;
+                    span{
+                        font-size: 1.7rem;
+                        line-height: 1.8rem;
+                        color: $white;
+                        font-weight: 700;
+                        margin: 0 0 1rem;
+                        text-align: center;
+                    }
+                    ol{ 
+                        list-style-type: decimal !important;
+                        padding-left: 1rem !important;
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width:992px) {
+    .content{
+        &.our-services{
+            .our-services-item{
+                .wpb-wrapper{
+                    .card{                        
+                        height: auto ;
+                    }
+                }
+            }
+        }
+    }
+}

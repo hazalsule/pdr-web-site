@@ -1,0 +1,174 @@
+.content{
+    &.home{
+        .contact{
+            text-align: left;
+            margin-bottom: 2rem;
+            .contact-box{
+                padding: 2rem 0;
+                span{
+                    color: $primary-color-2;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    font-size: 1.2rem;
+                    padding: 0 2rem;
+                }
+                .title{
+                    font-weight: 700;
+                    padding: 0 2rem;
+                    margin-top: 1rem;
+                }
+                .form-box{
+                    visibility: visible;
+                    animation-delay: 1s;
+                    padding: 2rem;
+                    .form-title{
+                        font-weight: 600;
+                        color: $primary-color-1;
+                        font-size: 2rem;
+                    }
+                    .contact-field input, form.law-cform .contact-field textarea {
+                        width: 100%;
+                        color: #7b7772;
+                        padding: 15px 24px;
+                        border: 1px solid rgba(123, 119, 114, 0.4);
+                        border-radius: 4px;
+                        background: inherit;
+                        &:focus{
+                            border: 1px solid $primary-color-1;
+                        }
+                    }
+                    .form-btn{
+                        width: 100%;
+                        border-radius: 10%;
+                        background-color: $primary-color-2;
+                        color: $white;
+                        border: none;
+                        padding: 15px 32px;
+                        border-radius: 0;
+                        font-size: 1rem;
+                        font-weight: 600;
+                        &:hover{
+                            background-color: $primary-color-1;
+                            color: $primary-color-2;
+                        }
+                    }
+                }
+            }
+            .card{
+                box-shadow: 0px 0px 20px 6px rgb(152 141 131 / 51%);
+                border-left: 5px solid $primary-color-2 !important;
+                border-radius: 0 !important;
+                text-align: left !important;
+                padding: 2rem;
+                line-height: 2rem;
+                margin-bottom: 1rem;
+                margin-left: auto;
+                margin-right: auto;
+                i{
+                    color: $primary-color-2;
+                }
+                .title{
+                    color: $primary-color-2;
+                    font-weight: 700;
+                    padding: 1rem 0;
+                }
+                .description{
+                    color: $primary-color-2;
+                }
+            }
+        }
+    }
+    &.contact{
+        .contact-us{
+            .contact-box{
+                padding: 2rem 0;
+                span{
+                    color: $primary-color-1;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    font-size: 1.2rem;
+                    padding: 0 0.8rem;
+                }
+                .title{
+                    font-weight: 700;
+                    padding: 0 0.8rem;
+                    margin-top: 1rem;
+                    color: $primary-color-2;
+                }
+                .form-box{
+                    visibility: visible;
+                    animation-delay: 1s;
+                    padding: 1rem;
+                    .form-title{
+                        font-weight: 600;
+                        color: $primary-color-1;
+                        font-size: 2rem;
+                    }
+                    .contact-field input, form.law-cform .contact-field textarea {
+                        width: 100%;
+                        color: #7b7772;
+                        padding: 15px 24px;
+                        border: 1px solid rgba(123, 119, 114, 0.4);
+                        border-radius: 4px;
+                        background: inherit;
+                        &:focus{
+                            border: 1px solid $primary-color-1;
+                        }
+                    }
+                    .form-btn{
+                        width: 100%;
+                        border-radius: 10%;
+                        background-color: $primary-color-2;
+                        color: $white;
+                        border: none;
+                        padding: 15px 32px;
+                        border-radius: 0;
+                        font-size: 1rem;
+                        font-weight: 600;
+                        &:hover{
+                            background-color: $primary-color-1;
+                            color: $primary-color-2;
+                        }
+                    }
+                }
+            }
+        }
+        .contact-wrapper{         
+            background-color: $primary-color-1;
+            padding: 4rem 0 2rem;
+            .card{
+                box-shadow: 0px 0px 20px 6px rgb(152 141 131 / 51%);
+                border-top: 5px solid $primary-color-2 !important;
+                border-bottom: 5px solid $primary-color-2 !important;
+                height: 300px;
+                border-radius: 0 !important;
+                text-align: left !important;
+                padding: 2rem;
+                line-height: 2rem;
+                margin-bottom: 1rem;
+                margin-left: auto;
+                margin-right: auto;
+                i{
+                    color: $primary-color-2;
+                }
+                .title{
+                    color: $primary-color-2;
+                    font-weight: 700;
+                    padding: 1rem 0;
+                }
+                .description{
+                    color: $primary-color-2;
+                }
+            }
+        }
+    }
+}
+@media (max-width:992px) {
+    .content{
+        &.contact{
+            .card{
+                height: auto !important;
+            }
+        }
+    }
+}
